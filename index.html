@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Question</title>
+
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#ffe6f0;
+    font-family:Arial,sans-serif;
+}
+
+.container{
+    text-align:center;
+}
+
+button{
+    padding:12px 30px;
+    font-size:18px;
+    margin:15px;
+    cursor:pointer;
+    border:none;
+    border-radius:8px;
+}
+
+#yes{
+    background:green;
+    color:white;
+}
+
+#no{
+    background:red;
+    color:white;
+    position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>will you come tomorrow? ❤️</h1>
+
+<button id="yes">Yes</button>
+<button id="no">No</button>
+
+<h2 id="result"></h2>
+
+</div>
+
+<script>
+
+const no=document.getElementById("no");
+
+no.addEventListener("mouseover",function(){
+
+const x=Math.random()*(window.innerWidth-100);
+
+const y=Math.random()*(window.innerHeight-50);
+
+no.style.left=x+"px";
+no.style.top=y+"px";
+
+});
+
+document.getElementById("yes").onclick=function(){
+
+document.getElementById("result").innerHTML="❤️ thank you thank you chinnaa! ❤️";
+
+};
+
+</script>
+
+</body>
+</html>
